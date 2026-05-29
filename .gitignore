@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.autosave
+
+# 竞赛附件数据（版权所有，不公开）
+*.xlsx
+*.csv
+*.mat
